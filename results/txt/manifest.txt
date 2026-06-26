@@ -1,0 +1,22 @@
+AMP reproducibility manifest
+Generated UTC: 2026-06-26T18:18:45.966104+00:00
+Python: 3.12.13 (main, Mar  3 2026, 15:35:03) [Clang 21.1.4 ]
+Platform: macOS-26.3.1-arm64-arm-64bit
+
+Zero file: /Users/vcasana/Documents/SN_CN/8_BINS/zeross.bin
+Zero file bytes: 16008416
+Zero file SHA256: fafb9436ce6a506de58c96c9bc9765d3942de3f15c921e99e0015b3e945fe0ac
+Zero entries: 2001052
+First zero ordinate: 14.134725142
+Last zero ordinate: 1132490.658714411
+
+RVM file: /Users/vcasana/Documents/SN_CN/8_BINS/zLamb.bin
+RVM file bytes: 16008416
+RVM file SHA256: b6f2a8d64600951f34ee29c701caff57ffb3c62805d1e1d3be8fa393f24b1252
+RVM entries: 2001052
+First RVM ordinate: 14.52134695306563
+Last RVM ordinate: 1132490.722587622
+
+Paired entries used by default: 2001052
+Active residual count: 2001050
+Default policy: use all paired entries; no 2,000,000 truncation.

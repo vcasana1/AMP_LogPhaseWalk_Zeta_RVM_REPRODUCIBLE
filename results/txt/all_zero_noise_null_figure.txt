@@ -1,0 +1,14 @@
+All-zero independent-noise null figure
+N = 2001052
+Active count = 2001050
+Seed = 20260631
+delta mean = -1.62910848184e-07
+delta std = 0.188066016895
+Window = 500
+Figure projection = 3D cumulative paths (Re S_k, Im S_k, k)
+Figure file = fig_all_zero_noise_null_paths.png
+
+Metrics:
+rvm_pure finalAbs=4.13310129561 maxAbs=8.20341908437 meanAbs=5.01383331996 medianAbs=5.47380294133 finalQ=0.00215638316624 maxQ=1.26398196439 meanQ=0.00481093922093 medianQ=0.00415162933453 q95Q=0.0111244955962 q99Q=0.0220930255442 windowMaxAbs=9.11048036212
+rvm_plus_independent_noise finalAbs=90.8111649774 maxAbs=211.45029984 meanAbs=110.194123843 medianAbs=120.477060496 finalQ=0.047379353531 maxQ=1.2975719017 meanQ=0.0835896349196 medianQ=0.0886474908506 q95Q=0.11922575691 q99Q=0.151888626038 windowMaxAbs=18.4596623866
+zeta_true finalAbs=171.239573504 maxAbs=209.213482028 meanAbs=175.170404215 medianAbs=176.260372119 finalQ=0.0893416607258 maxQ=1.2895947887 meanQ=0.165447011695 medianQ=0.128315735638 q95Q=0.369108470815 q99Q=0.655135063397 windowMaxAbs=55.5108136522
